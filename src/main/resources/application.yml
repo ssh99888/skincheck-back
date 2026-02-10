@@ -37,9 +37,9 @@ cloud:
       access-key: ${AWS_ACCESS_KEY}
       secret-key: ${AWS_SECRET_KEY}
     region:
-      static: ap-southeast-2
+      static: ap-northeast-2
     s3:
-      bucket: skincheck-images
+      bucket: skincheck-bucket1
 
 deepseek:
   api-key: "sk-25e6993e099545988b7e1c4711077339"

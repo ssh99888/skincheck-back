@@ -5,8 +5,8 @@ server:
 spring:
   datasource:
     url: jdbc:mysql://localhost:3306/skincheck?useSSL=false&serverTimezone=Asia/Seoul&characterEncoding=UTF-8
-    username: hyunse
-    password: Gp@2938563
+    username: ssh
+    password: 1234
   jpa:
     hibernate:
       ddl-auto: update
